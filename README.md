@@ -1,5 +1,7 @@
 # Instant CSV / Excel Cleaner & Auto-EDA Dashboard
 
+🚀 **Live Web App:** https://instant-csv-cleaner-eda-w52rp4yssesbnklwltqpsw.streamlit.app/
+
 A live, drag-and-drop Python & Streamlit web app that cleans messy CSV/Excel files in seconds:
 - Exact duplicate removal
 - Whitespace trimming & missing-token normalization (`?`, `unknown`, `None`)
